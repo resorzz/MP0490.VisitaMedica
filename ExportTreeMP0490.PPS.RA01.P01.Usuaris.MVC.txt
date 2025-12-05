@@ -1,0 +1,90 @@
+Folder PATH listing for volume Windows
+Volume serial number is 4EDE-83DD
+C:.
+¦   .classpath
+¦   .project
+¦   ExportTreeMP0490.PPS.RA01.P01.Usuaris.MVC.txt
+¦   visitalog.json
+¦   
++---.settings
+¦       org.eclipse.core.resources.prefs
+¦       org.eclipse.jdt.core.prefs
+¦       
++---bin
+¦   +---lib
+¦   ¦       commons-codec-1.20.0.jar
+¦   ¦       gson-2.13.2.jar
+¦   ¦       
+¦   +---maspons
+¦       +---max
+¦           +---dam
+¦               +---mp09
+¦                   +---uf01
+¦                       +---pr2
+¦                           +---app
+¦                           ¦       Main.class
+¦                           ¦       
+¦                           +---seguretat
+¦                               +---controller
+¦                               ¦       VisitaMedicaController.class
+¦                               ¦       
+¦                               +---model
+¦                               ¦   +---domain
+¦                               ¦   ¦       VisitaMedica.class
+¦                               ¦   ¦       VisitaMedicaLog.class
+¦                               ¦   ¦       
+¦                               ¦   +---repository
+¦                               ¦   ¦       VisitaMedicaLogJsonRepository$1.class
+¦                               ¦   ¦       VisitaMedicaLogJsonRepository$2.class
+¦                               ¦   ¦       VisitaMedicaLogJsonRepository-DESKTOP-T60JJMM.class
+¦                               ¦   ¦       VisitaMedicaLogJsonRepository.class
+¦                               ¦   ¦       VisitaMedicaMemoryRepository.class
+¦                               ¦   ¦       
+¦                               ¦   +---service
+¦                               ¦           AESSecurityService.class
+¦                               ¦           MD5SecurityService.class
+¦                               ¦           SHA256SecurityService.class
+¦                               ¦           VisitaMedicaService.class
+¦                               ¦           
+¦                               +---view
+¦                                       VisitaMedicaConsoleView.class
+¦                                       
++---Documents
+¦       Llibreries.txt
+¦       
++---src
+    +---lib
+    ¦       commons-codec-1.20.0.jar
+    ¦       gson-2.13.2.jar
+    ¦       
+    +---maspons
+        +---max
+            +---dam
+                +---mp09
+                    +---uf01
+                        +---pr2
+                            +---app
+                            ¦       Main.java
+                            ¦       
+                            +---seguretat
+                                +---controller
+                                ¦       VisitaMedicaController.java
+                                ¦       
+                                +---model
+                                ¦   +---domain
+                                ¦   ¦       VisitaMedica.java
+                                ¦   ¦       VisitaMedicaLog.java
+                                ¦   ¦       
+                                ¦   +---repository
+                                ¦   ¦       VisitaMedicaLogJsonRepository.java
+                                ¦   ¦       VisitaMedicaMemoryRepository.java
+                                ¦   ¦       
+                                ¦   +---service
+                                ¦           AESSecurityService.java
+                                ¦           MD5SecurityService.java
+                                ¦           SHA256SecurityService.java
+                                ¦           VisitaMedicaService.java
+                                ¦           
+                                +---view
+                                        VisitaMedicaConsoleView.java
+                                        

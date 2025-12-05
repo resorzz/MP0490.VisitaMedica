@@ -1,0 +1,90 @@
+[
+  {
+    "algoritme": "MD5",
+    "accio": "ENC",
+    "visita": {
+      "idVisita": 1,
+      "nomPacient": "agYTE9IuUeDyW3zU3AZSMw\u003d\u003d",
+      "nomMetge": "Joan",
+      "data": "2025-12-05",
+      "diagnostic": "uNko4zSdN+NABX8RuM9r2A\u003d\u003d"
+    }
+  },
+  {
+    "algoritme": "SHA256",
+    "accio": "ENC",
+    "visita": {
+      "idVisita": 1,
+      "nomPacient": "oaWTbTsPimn9Yske2ZkNO9QUxeeMYD4oN8Zcn0apPrg\u003d",
+      "nomMetge": "Joan",
+      "data": "2025-12-05",
+      "diagnostic": "y9bd+tg0rVDV/QNV+cXIidKLiFrFHojeJ/q2tNCQlBQ\u003d"
+    }
+  },
+  {
+    "algoritme": "AES",
+    "accio": "ENC",
+    "visita": {
+      "idVisita": 1,
+      "nomPacient": "HmrG179c4fNbyt4PNiP1Sg\u003d\u003d",
+      "nomMetge": "Joan",
+      "data": "2025-12-05",
+      "diagnostic": "y3ObVjm7ivkasQOqbK77wg\u003d\u003d"
+    }
+  },
+  {
+    "algoritme": "AES",
+    "accio": "DESENC",
+    "visita": {
+      "idVisita": 1,
+      "nomPacient": "Max",
+      "nomMetge": "Joan",
+      "data": "2025-12-05",
+      "diagnostic": "Perdent el cap"
+    }
+  },
+  {
+    "algoritme": "MD5",
+    "accio": "ENC",
+    "visita": {
+      "idVisita": 2,
+      "nomPacient": "agYTE9IuUeDyW3zU3AZSMw\u003d\u003d",
+      "nomMetge": "Joa",
+      "data": "2012-03-05",
+      "diagnostic": "Yj0E2pBprrG6KPzg9K43pQ\u003d\u003d"
+    }
+  },
+  {
+    "algoritme": "SHA256",
+    "accio": "ENC",
+    "visita": {
+      "idVisita": 2,
+      "nomPacient": "oaWTbTsPimn9Yske2ZkNO9QUxeeMYD4oN8Zcn0apPrg\u003d",
+      "nomMetge": "Joa",
+      "data": "2012-03-05",
+      "diagnostic": "yACNM6OMyK+vG9Qpk1p07bInbJ+KYnWorilhZmVDC54\u003d"
+    }
+  },
+  {
+    "algoritme": "AES",
+    "accio": "ENC",
+    "visita": {
+      "idVisita": 2,
+      "nomPacient": "HmrG179c4fNbyt4PNiP1Sg\u003d\u003d",
+      "nomMetge": "Joa",
+      "data": "2012-03-05",
+      "diagnostic": "sCWl3CBZ2i2QGOVhq/7MuA\u003d\u003d"
+    }
+  },
+  {
+    "algoritme": "AES",
+    "accio": "DESENC",
+    "visita": {
+      "idVisita": 2,
+      "nomPacient": "Max",
+      "nomMetge": "Joa",
+      "data": "2012-03-05",
+      "diagnostic": "saxdfaf"
+    }
+  }
+]
